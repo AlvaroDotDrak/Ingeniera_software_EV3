@@ -1,0 +1,366 @@
+2025-10-27 16:13:54,847:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-27 16:13:54,847:INFO:[33mPress CTRL+C to quit[0m
+2025-10-27 16:16:48,365:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-27 16:16:48,365:INFO:[33mPress CTRL+C to quit[0m
+2025-10-27 16:22:12,380:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-27 16:22:12,380:INFO:[33mPress CTRL+C to quit[0m
+2025-10-27 16:23:10,436:INFO:127.0.0.1 - - [27/Oct/2025 16:23:10] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2025-10-27 16:23:10,818:INFO:127.0.0.1 - - [27/Oct/2025 16:23:10] "POST /api/auth/login HTTP/1.1" 200 -
+2025-10-27 16:23:13,618:INFO:127.0.0.1 - - [27/Oct/2025 16:23:13] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:13,939:INFO:127.0.0.1 - - [27/Oct/2025 16:23:13] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:14,185:INFO:127.0.0.1 - - [27/Oct/2025 16:23:14] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:15,728:INFO:127.0.0.1 - - [27/Oct/2025 16:23:15] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:16,036:INFO:127.0.0.1 - - [27/Oct/2025 16:23:16] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:16,505:INFO:127.0.0.1 - - [27/Oct/2025 16:23:16] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:16,815:INFO:127.0.0.1 - - [27/Oct/2025 16:23:16] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:21,459:INFO:127.0.0.1 - - [27/Oct/2025 16:23:21] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:21,777:INFO:127.0.0.1 - - [27/Oct/2025 16:23:21] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:21,780:INFO:127.0.0.1 - - [27/Oct/2025 16:23:21] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:22,089:INFO:127.0.0.1 - - [27/Oct/2025 16:23:22] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:29,121:INFO:127.0.0.1 - - [27/Oct/2025 16:23:29] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:29,432:INFO:127.0.0.1 - - [27/Oct/2025 16:23:29] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:29,436:INFO:127.0.0.1 - - [27/Oct/2025 16:23:29] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:29,744:INFO:127.0.0.1 - - [27/Oct/2025 16:23:29] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:30,335:INFO:127.0.0.1 - - [27/Oct/2025 16:23:30] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:30,645:INFO:127.0.0.1 - - [27/Oct/2025 16:23:30] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:32,879:INFO:127.0.0.1 - - [27/Oct/2025 16:23:32] "OPTIONS /api/sales HTTP/1.1" 200 -
+2025-10-27 16:23:33,199:INFO:127.0.0.1 - - [27/Oct/2025 16:23:33] "[33mPOST /api/sales HTTP/1.1[0m" 404 -
+2025-10-27 16:23:36,288:INFO:127.0.0.1 - - [27/Oct/2025 16:23:36] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:36,607:INFO:127.0.0.1 - - [27/Oct/2025 16:23:36] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:36,609:INFO:127.0.0.1 - - [27/Oct/2025 16:23:36] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:36,919:INFO:127.0.0.1 - - [27/Oct/2025 16:23:36] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:37,497:INFO:127.0.0.1 - - [27/Oct/2025 16:23:37] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:37,816:INFO:127.0.0.1 - - [27/Oct/2025 16:23:37] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:39,202:INFO:127.0.0.1 - - [27/Oct/2025 16:23:39] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:39,514:INFO:127.0.0.1 - - [27/Oct/2025 16:23:39] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:39,777:INFO:127.0.0.1 - - [27/Oct/2025 16:23:39] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:39,966:INFO:127.0.0.1 - - [27/Oct/2025 16:23:39] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:43,059:INFO:127.0.0.1 - - [27/Oct/2025 16:23:43] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:43,363:INFO:127.0.0.1 - - [27/Oct/2025 16:23:43] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:43,368:INFO:127.0.0.1 - - [27/Oct/2025 16:23:43] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:43,674:INFO:127.0.0.1 - - [27/Oct/2025 16:23:43] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:43,936:INFO:127.0.0.1 - - [27/Oct/2025 16:23:43] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:43,982:INFO:127.0.0.1 - - [27/Oct/2025 16:23:43] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:44,347:INFO:127.0.0.1 - - [27/Oct/2025 16:23:44] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:44,659:INFO:127.0.0.1 - - [27/Oct/2025 16:23:44] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:48,553:INFO:127.0.0.1 - - [27/Oct/2025 16:23:48] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:48,858:INFO:127.0.0.1 - - [27/Oct/2025 16:23:48] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:48,862:INFO:127.0.0.1 - - [27/Oct/2025 16:23:48] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:49,167:INFO:127.0.0.1 - - [27/Oct/2025 16:23:49] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:57,510:INFO:127.0.0.1 - - [27/Oct/2025 16:23:57] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:57,818:INFO:127.0.0.1 - - [27/Oct/2025 16:23:57] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:57,824:INFO:127.0.0.1 - - [27/Oct/2025 16:23:57] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:58,148:INFO:127.0.0.1 - - [27/Oct/2025 16:23:58] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:58,481:INFO:127.0.0.1 - - [27/Oct/2025 16:23:58] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:23:58,793:INFO:127.0.0.1 - - [27/Oct/2025 16:23:58] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:24:02,467:INFO:127.0.0.1 - - [27/Oct/2025 16:24:02] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:24:02,778:INFO:127.0.0.1 - - [27/Oct/2025 16:24:02] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:24:04,254:INFO:127.0.0.1 - - [27/Oct/2025 16:24:04] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:24:04,567:INFO:127.0.0.1 - - [27/Oct/2025 16:24:04] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:24:04,570:INFO:127.0.0.1 - - [27/Oct/2025 16:24:04] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:24:04,880:INFO:127.0.0.1 - - [27/Oct/2025 16:24:04] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:02,806:INFO:127.0.0.1 - - [27/Oct/2025 16:25:02] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:03,110:INFO:127.0.0.1 - - [27/Oct/2025 16:25:03] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:42,017:INFO:127.0.0.1 - - [27/Oct/2025 16:25:42] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:42,339:INFO:Admin 'admin' created product 'Porotos'
+2025-10-27 16:25:42,339:INFO:127.0.0.1 - - [27/Oct/2025 16:25:42] "POST /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:42,590:INFO:127.0.0.1 - - [27/Oct/2025 16:25:42] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:44,684:INFO:127.0.0.1 - - [27/Oct/2025 16:25:44] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:44,995:INFO:127.0.0.1 - - [27/Oct/2025 16:25:44] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:48,211:INFO:127.0.0.1 - - [27/Oct/2025 16:25:48] "OPTIONS /api/sales HTTP/1.1" 200 -
+2025-10-27 16:25:48,522:ERROR:Exception on /api/sales [POST]
+Traceback (most recent call last):
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\app.py", line 34, in decorated
+    return f(current_user, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\app.py", line 125, in create_sale
+    if product.stock < data['quantity']:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'int' and 'str'
+2025-10-27 16:25:48,526:INFO:127.0.0.1 - - [27/Oct/2025 16:25:48] "[35m[1mPOST /api/sales HTTP/1.1[0m" 500 -
+2025-10-27 16:25:51,158:INFO:127.0.0.1 - - [27/Oct/2025 16:25:51] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:51,461:INFO:127.0.0.1 - - [27/Oct/2025 16:25:51] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:51,463:INFO:127.0.0.1 - - [27/Oct/2025 16:25:51] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:51,773:INFO:127.0.0.1 - - [27/Oct/2025 16:25:51] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:54,451:INFO:127.0.0.1 - - [27/Oct/2025 16:25:54] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:54,755:INFO:127.0.0.1 - - [27/Oct/2025 16:25:54] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:56,041:INFO:127.0.0.1 - - [27/Oct/2025 16:25:56] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:25:56,356:INFO:127.0.0.1 - - [27/Oct/2025 16:25:56] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:26:00,350:INFO:127.0.0.1 - - [27/Oct/2025 16:26:00] "OPTIONS /api/sales HTTP/1.1" 200 -
+2025-10-27 16:26:00,655:ERROR:Exception on /api/sales [POST]
+Traceback (most recent call last):
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\app.py", line 34, in decorated
+    return f(current_user, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\app.py", line 125, in create_sale
+    if product.stock < data['quantity']:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'int' and 'str'
+2025-10-27 16:26:00,657:INFO:127.0.0.1 - - [27/Oct/2025 16:26:00] "[35m[1mPOST /api/sales HTTP/1.1[0m" 500 -
+2025-10-27 16:28:01,507:INFO:127.0.0.1 - - [27/Oct/2025 16:28:01] "OPTIONS /api/sales HTTP/1.1" 200 -
+2025-10-27 16:28:01,773:ERROR:Exception on /api/sales [POST]
+Traceback (most recent call last):
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\app.py", line 34, in decorated
+    return f(current_user, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\app.py", line 125, in create_sale
+    quantity = int(data['quantity'])
+TypeError: '<' not supported between instances of 'int' and 'str'
+2025-10-27 16:28:01,775:INFO:127.0.0.1 - - [27/Oct/2025 16:28:01] "[35m[1mPOST /api/sales HTTP/1.1[0m" 500 -
+2025-10-27 16:28:03,730:INFO:127.0.0.1 - - [27/Oct/2025 16:28:03] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:04,044:INFO:127.0.0.1 - - [27/Oct/2025 16:28:04] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:04,048:INFO:127.0.0.1 - - [27/Oct/2025 16:28:04] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:04,357:INFO:127.0.0.1 - - [27/Oct/2025 16:28:04] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:04,623:INFO:127.0.0.1 - - [27/Oct/2025 16:28:04] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:04,669:INFO:127.0.0.1 - - [27/Oct/2025 16:28:04] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:05,204:INFO:127.0.0.1 - - [27/Oct/2025 16:28:05] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:05,523:INFO:127.0.0.1 - - [27/Oct/2025 16:28:05] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:05,973:INFO:127.0.0.1 - - [27/Oct/2025 16:28:05] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:06,279:INFO:127.0.0.1 - - [27/Oct/2025 16:28:06] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:12,029:INFO:127.0.0.1 - - [27/Oct/2025 16:28:12] "OPTIONS /api/sales HTTP/1.1" 200 -
+2025-10-27 16:28:12,339:ERROR:Exception on /api/sales [POST]
+Traceback (most recent call last):
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\app.py", line 34, in decorated
+    return f(current_user, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\app.py", line 125, in create_sale
+    quantity = int(data['quantity'])
+TypeError: '<' not supported between instances of 'int' and 'str'
+2025-10-27 16:28:12,340:INFO:127.0.0.1 - - [27/Oct/2025 16:28:12] "[35m[1mPOST /api/sales HTTP/1.1[0m" 500 -
+2025-10-27 16:28:15,507:INFO:127.0.0.1 - - [27/Oct/2025 16:28:15] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:15,817:INFO:127.0.0.1 - - [27/Oct/2025 16:28:15] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:15,819:INFO:127.0.0.1 - - [27/Oct/2025 16:28:15] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:16,129:INFO:127.0.0.1 - - [27/Oct/2025 16:28:16] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:23,036:INFO:127.0.0.1 - - [27/Oct/2025 16:28:23] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:23,351:INFO:127.0.0.1 - - [27/Oct/2025 16:28:23] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:23,614:INFO:127.0.0.1 - - [27/Oct/2025 16:28:23] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:23,958:INFO:127.0.0.1 - - [27/Oct/2025 16:28:23] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:24,263:INFO:127.0.0.1 - - [27/Oct/2025 16:28:24] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:28:26,822:INFO:127.0.0.1 - - [27/Oct/2025 16:28:26] "OPTIONS /api/sales HTTP/1.1" 200 -
+2025-10-27 16:28:27,126:ERROR:Exception on /api/sales [POST]
+Traceback (most recent call last):
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\app.py", line 34, in decorated
+    return f(current_user, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\app.py", line 125, in create_sale
+    quantity = int(data['quantity'])
+TypeError: '<' not supported between instances of 'int' and 'str'
+2025-10-27 16:28:27,128:INFO:127.0.0.1 - - [27/Oct/2025 16:28:27] "[35m[1mPOST /api/sales HTTP/1.1[0m" 500 -
+2025-10-27 16:29:14,782:INFO:127.0.0.1 - - [27/Oct/2025 16:29:14] "OPTIONS /api/sales HTTP/1.1" 200 -
+2025-10-27 16:29:15,094:ERROR:Exception on /api/sales [POST]
+Traceback (most recent call last):
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\app.py", line 34, in decorated
+    return f(current_user, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alvar\Desktop\Actividad 2 y 6\Evaluacion 3 Ingeniera de software\App\backend\app.py", line 125, in create_sale
+    quantity = int(data['quantity'])
+TypeError: '<' not supported between instances of 'int' and 'str'
+2025-10-27 16:29:15,096:INFO:127.0.0.1 - - [27/Oct/2025 16:29:15] "[35m[1mPOST /api/sales HTTP/1.1[0m" 500 -
+2025-10-27 16:29:25,045:INFO:127.0.0.1 - - [27/Oct/2025 16:29:25] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:25,350:INFO:127.0.0.1 - - [27/Oct/2025 16:29:25] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:25,354:INFO:127.0.0.1 - - [27/Oct/2025 16:29:25] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:25,660:INFO:127.0.0.1 - - [27/Oct/2025 16:29:25] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:25,925:INFO:127.0.0.1 - - [27/Oct/2025 16:29:25] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:25,972:INFO:127.0.0.1 - - [27/Oct/2025 16:29:25] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:26,236:INFO:127.0.0.1 - - [27/Oct/2025 16:29:26] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:26,425:INFO:127.0.0.1 - - [27/Oct/2025 16:29:26] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:28,356:INFO:127.0.0.1 - - [27/Oct/2025 16:29:28] "OPTIONS /api/sales HTTP/1.1" 200 -
+2025-10-27 16:29:28,684:INFO:User 'admin' registered sale of 1 of 'Porotos'
+2025-10-27 16:29:28,684:INFO:127.0.0.1 - - [27/Oct/2025 16:29:28] "POST /api/sales HTTP/1.1" 200 -
+2025-10-27 16:29:31,831:INFO:127.0.0.1 - - [27/Oct/2025 16:29:31] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:32,135:INFO:127.0.0.1 - - [27/Oct/2025 16:29:32] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:32,137:INFO:127.0.0.1 - - [27/Oct/2025 16:29:32] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:32,448:INFO:127.0.0.1 - - [27/Oct/2025 16:29:32] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:33,474:INFO:127.0.0.1 - - [27/Oct/2025 16:29:33] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:33,735:INFO:127.0.0.1 - - [27/Oct/2025 16:29:33] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:33,935:INFO:127.0.0.1 - - [27/Oct/2025 16:29:33] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:34,248:INFO:127.0.0.1 - - [27/Oct/2025 16:29:34] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:35,365:INFO:127.0.0.1 - - [27/Oct/2025 16:29:35] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:29:35,676:INFO:127.0.0.1 - - [27/Oct/2025 16:29:35] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:15,875:INFO:127.0.0.1 - - [27/Oct/2025 16:30:15] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:16,183:INFO:127.0.0.1 - - [27/Oct/2025 16:30:16] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:16,185:INFO:127.0.0.1 - - [27/Oct/2025 16:30:16] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:16,494:INFO:127.0.0.1 - - [27/Oct/2025 16:30:16] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:18,552:INFO:127.0.0.1 - - [27/Oct/2025 16:30:18] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:18,863:INFO:127.0.0.1 - - [27/Oct/2025 16:30:18] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:19,503:INFO:127.0.0.1 - - [27/Oct/2025 16:30:19] "OPTIONS /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:30:19,808:INFO:127.0.0.1 - - [27/Oct/2025 16:30:19] "OPTIONS /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:30:19,809:INFO:127.0.0.1 - - [27/Oct/2025 16:30:19] "OPTIONS /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:30:19,810:INFO:127.0.0.1 - - [27/Oct/2025 16:30:19] "OPTIONS /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:30:19,817:INFO:127.0.0.1 - - [27/Oct/2025 16:30:19] "GET /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:30:20,117:INFO:127.0.0.1 - - [27/Oct/2025 16:30:20] "GET /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:30:20,122:INFO:127.0.0.1 - - [27/Oct/2025 16:30:20] "GET /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:30:20,427:INFO:127.0.0.1 - - [27/Oct/2025 16:30:20] "GET /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:30:30,271:INFO:127.0.0.1 - - [27/Oct/2025 16:30:30] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:30,272:INFO:127.0.0.1 - - [27/Oct/2025 16:30:30] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:30,533:INFO:127.0.0.1 - - [27/Oct/2025 16:30:30] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:30,578:INFO:127.0.0.1 - - [27/Oct/2025 16:30:30] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:30,843:INFO:127.0.0.1 - - [27/Oct/2025 16:30:30] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:30,891:INFO:127.0.0.1 - - [27/Oct/2025 16:30:30] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:31,155:INFO:127.0.0.1 - - [27/Oct/2025 16:30:31] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:31,361:INFO:127.0.0.1 - - [27/Oct/2025 16:30:31] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:32,035:INFO:127.0.0.1 - - [27/Oct/2025 16:30:32] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:32,348:INFO:127.0.0.1 - - [27/Oct/2025 16:30:32] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:32,610:INFO:127.0.0.1 - - [27/Oct/2025 16:30:32] "OPTIONS /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:30:32,825:INFO:127.0.0.1 - - [27/Oct/2025 16:30:32] "OPTIONS /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:30:32,826:INFO:127.0.0.1 - - [27/Oct/2025 16:30:32] "OPTIONS /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:30:32,827:INFO:127.0.0.1 - - [27/Oct/2025 16:30:32] "OPTIONS /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:30:32,830:INFO:127.0.0.1 - - [27/Oct/2025 16:30:32] "GET /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:30:32,920:INFO:127.0.0.1 - - [27/Oct/2025 16:30:32] "GET /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:30:32,925:INFO:127.0.0.1 - - [27/Oct/2025 16:30:32] "GET /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:30:33,140:INFO:127.0.0.1 - - [27/Oct/2025 16:30:33] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:33,142:INFO:127.0.0.1 - - [27/Oct/2025 16:30:33] "GET /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:30:33,169:INFO:127.0.0.1 - - [27/Oct/2025 16:30:33] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:33,450:INFO:127.0.0.1 - - [27/Oct/2025 16:30:33] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:33,526:INFO:127.0.0.1 - - [27/Oct/2025 16:30:33] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:34,205:INFO:127.0.0.1 - - [27/Oct/2025 16:30:34] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:34,527:INFO:127.0.0.1 - - [27/Oct/2025 16:30:34] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:35,270:INFO:127.0.0.1 - - [27/Oct/2025 16:30:35] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:35,577:INFO:127.0.0.1 - - [27/Oct/2025 16:30:35] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:35,847:INFO:127.0.0.1 - - [27/Oct/2025 16:30:35] "GET /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:30:36,153:INFO:127.0.0.1 - - [27/Oct/2025 16:30:36] "GET /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:30:36,153:INFO:127.0.0.1 - - [27/Oct/2025 16:30:36] "GET /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:30:36,465:INFO:127.0.0.1 - - [27/Oct/2025 16:30:36] "GET /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:30:37,348:INFO:127.0.0.1 - - [27/Oct/2025 16:30:37] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:37,349:INFO:127.0.0.1 - - [27/Oct/2025 16:30:37] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:37,616:INFO:127.0.0.1 - - [27/Oct/2025 16:30:37] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:37,662:INFO:127.0.0.1 - - [27/Oct/2025 16:30:37] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:37,927:INFO:127.0.0.1 - - [27/Oct/2025 16:30:37] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:30:37,974:INFO:127.0.0.1 - - [27/Oct/2025 16:30:37] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:26,177:INFO:127.0.0.1 - - [27/Oct/2025 16:34:26] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:26,178:INFO:127.0.0.1 - - [27/Oct/2025 16:34:26] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:26,439:INFO:127.0.0.1 - - [27/Oct/2025 16:34:26] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:26,487:INFO:127.0.0.1 - - [27/Oct/2025 16:34:26] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:27,174:INFO:127.0.0.1 - - [27/Oct/2025 16:34:27] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:27,493:INFO:127.0.0.1 - - [27/Oct/2025 16:34:27] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:32,316:INFO:127.0.0.1 - - [27/Oct/2025 16:34:32] "OPTIONS /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:34:32,617:INFO:127.0.0.1 - - [27/Oct/2025 16:34:32] "OPTIONS /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:34:32,620:INFO:127.0.0.1 - - [27/Oct/2025 16:34:32] "OPTIONS /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:34:32,623:INFO:127.0.0.1 - - [27/Oct/2025 16:34:32] "OPTIONS /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:34:32,630:INFO:127.0.0.1 - - [27/Oct/2025 16:34:32] "GET /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:34:32,927:INFO:127.0.0.1 - - [27/Oct/2025 16:34:32] "GET /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:34:32,943:INFO:127.0.0.1 - - [27/Oct/2025 16:34:32] "GET /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:34:33,238:INFO:127.0.0.1 - - [27/Oct/2025 16:34:33] "GET /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:34:36,243:INFO:127.0.0.1 - - [27/Oct/2025 16:34:36] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:36,244:INFO:127.0.0.1 - - [27/Oct/2025 16:34:36] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:36,508:INFO:127.0.0.1 - - [27/Oct/2025 16:34:36] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:36,555:INFO:127.0.0.1 - - [27/Oct/2025 16:34:36] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:36,819:INFO:127.0.0.1 - - [27/Oct/2025 16:34:36] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:36,866:INFO:127.0.0.1 - - [27/Oct/2025 16:34:36] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:37,130:INFO:127.0.0.1 - - [27/Oct/2025 16:34:37] "GET /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:34:37,348:INFO:127.0.0.1 - - [27/Oct/2025 16:34:37] "GET /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:34:37,351:INFO:127.0.0.1 - - [27/Oct/2025 16:34:37] "GET /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:34:37,437:INFO:127.0.0.1 - - [27/Oct/2025 16:34:37] "GET /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:34:37,660:INFO:127.0.0.1 - - [27/Oct/2025 16:34:37] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:37,796:INFO:127.0.0.1 - - [27/Oct/2025 16:34:37] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:37,990:INFO:127.0.0.1 - - [27/Oct/2025 16:34:37] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:38,312:INFO:127.0.0.1 - - [27/Oct/2025 16:34:38] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:38,557:INFO:127.0.0.1 - - [27/Oct/2025 16:34:38] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:38,680:INFO:127.0.0.1 - - [27/Oct/2025 16:34:38] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:38,968:INFO:127.0.0.1 - - [27/Oct/2025 16:34:38] "OPTIONS /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:34:39,269:INFO:127.0.0.1 - - [27/Oct/2025 16:34:39] "OPTIONS /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:34:39,270:INFO:127.0.0.1 - - [27/Oct/2025 16:34:39] "OPTIONS /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:34:39,272:INFO:127.0.0.1 - - [27/Oct/2025 16:34:39] "OPTIONS /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:34:39,275:INFO:127.0.0.1 - - [27/Oct/2025 16:34:39] "GET /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:34:39,583:INFO:127.0.0.1 - - [27/Oct/2025 16:34:39] "GET /api/reports/sales HTTP/1.1" 200 -
+2025-10-27 16:34:39,584:INFO:127.0.0.1 - - [27/Oct/2025 16:34:39] "GET /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:34:39,906:INFO:127.0.0.1 - - [27/Oct/2025 16:34:39] "GET /api/reports/inventory HTTP/1.1" 200 -
+2025-10-27 16:34:45,479:INFO:127.0.0.1 - - [27/Oct/2025 16:34:45] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:45,793:INFO:127.0.0.1 - - [27/Oct/2025 16:34:45] "OPTIONS /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:45,795:INFO:127.0.0.1 - - [27/Oct/2025 16:34:45] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:46,104:INFO:127.0.0.1 - - [27/Oct/2025 16:34:46] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:46,859:INFO:127.0.0.1 - - [27/Oct/2025 16:34:46] "GET /api/products HTTP/1.1" 200 -
+2025-10-27 16:34:47,172:INFO:127.0.0.1 - - [27/Oct/2025 16:34:47] "GET /api/products HTTP/1.1" 200 -
